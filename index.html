@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gokul PK - DevOps Engineer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Gokul</h1>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" onclick="showPasswordPrompt(event)">Files</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Password Modal -->
+    <div id="passwordModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Secure Files Access</h2>
+            <p>Please enter the password to access files</p>
+            <input type="password" id="passwordInput" placeholder="Enter password">
+            <button onclick="checkPassword()" class="btn">Access Files</button>
+            <p id="errorMessage" class="error-message"></p>
+        </div>
+    </div>
+
+    <!-- Protected Files Section -->
+    <section id="files" class="files hidden">
+        <div class="container">
+            <h2 class="section-title">Protected Files</h2>
+            <div class="files-grid">
+                <div class="file-card">
+                    <h3>Resume</h3>
+                    <p>Download my detailed resume in PDF format</p>
+                    <a href="#" class="btn-small">Download PDF</a>
+                </div>
+                <div class="file-card">
+                    <h3>Certificates</h3>
+                    <p>View my professional certifications</p>
+                    <a href="#" class="btn-small">View Certificates</a>
+                </div>
+                <div class="file-card">
+                    <h3>Project Documentation</h3>
+                    <p>Detailed documentation for all projects</p>
+                    <a href="#" class="btn-small">View Docs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title">Hi, I'm Gokul PK</h2>
+            <p class="hero-subtitle">CPU Design | Verification | Physical Design | DevOps | Cloud Infrastructure</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="about-text">
+                <strong>Where Silicon Meets Intelligence, Automation Meets Creativity, and Stories Become Code</strong>
+            </p>
+            <p class="about-text">
+                I'm an engineer who designs CPU cores, automates cloud infrastructure with cutting-edge DevOps pipelines, builds AI-powered applications with Generative AI, and tells award-winning stories through film. With 7+ years of experience spanning hardware architecture, cloud engineering, and creative storytelling, I bring a unique fusion of technical depth and creative vision to every project.
+            </p>
+            <p class="about-text">
+                <strong>Hardware-Informed AI & MLOps:</strong> My background in designing Out-of-Order CPUs, GPU compute architectures, and multi-core systems gives me deep insight into how AI models execute on silicon. I understand optimization not just for accuracy, but for real-world deployment: latency, throughput, power consumption, and cost. I've built production-grade infrastructure with GitOps workflows (ArgoCD), Kubernetes orchestration, and comprehensive monitoring—exactly the foundation needed for robust MLOps pipelines.
+            </p>
+            <p class="about-text">
+                <strong>Generative AI in Action:</strong> Using Lovable.dev, I built Tablet Doc Studio—an AI-powered document automation platform that achieved a 94% efficiency gain by transforming manual 4-hour processes into seamless 15-minute workflows. This project showcases my ability to leverage Generative AI for solving real-world problems with intelligent automation and conversational interfaces.
+            </p>
+            <p class="about-text">
+                <strong>The Art of Storytelling:</strong> My multiple Best Short Film Awards demonstrate an intuitive understanding of human narratives, emotional resonance, and creative expression—crucial skills for designing AI prompts, evaluating model outputs, and bridging technical and creative teams. In Generative AI, we're not just building models; we're creating tools that tell stories and express ideas.
+            </p>
+            <p class="about-text">
+                <strong>Technical Arsenal:</strong> Python, C++, JavaScript/TypeScript, Verilog | AI/ML Frameworks & API Integration | AWS, Azure, GCP, Kubernetes, Docker, ArgoCD, Terraform | MLOps, GitOps, Infrastructure as Code | CPU/GPU Design, Computer Architecture, Performance Optimization | Creative Problem-Solving, Technical Storytelling, Cross-Functional Collaboration
+            </p>
+            <p class="about-text">
+                I see technology as a convergence point where compute architecture, intelligent automation, and human creativity meet. Let's build something extraordinary together.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+
+            <!-- DevOps & Cloud Infrastructure -->
+            <h3 class="category-title">DevOps & Cloud Infrastructure</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Terraform AWS Infrastructure</h3>
+                    <p>Complete AWS infrastructure with VPC, EC2 instances, and Application Load Balancer. Multi-AZ deployment with auto-scaling and security groups using Infrastructure as Code.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/terraform-aws-infrastructure" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Docker Microservices App</h3>
+                    <p>Multi-container application with Node.js frontend, Python backend, PostgreSQL, and Redis. Orchestrated with Docker Compose for development and production environments.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/docker-microservices-app" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Kubernetes Helm Deployment</h3>
+                    <p>Production-ready Helm chart for Kubernetes with autoscaling, ingress, health checks, and security configurations. Supports multi-environment deployments.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/kubernetes-helm-deployment" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Ansible Server Automation</h3>
+                    <p>Comprehensive server automation with Ansible playbooks and roles. Automates Nginx web server configuration, user management, and application deployment.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/ansible-server-automation" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Jenkins CI/CD Pipeline</h3>
+                    <p>Multi-stage CI/CD pipeline with Docker integration. Includes build, test, and deployment stages with Jenkins Configuration as Code (JCasC).</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/jenkins-cicd-pipeline" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Prometheus & Grafana Monitoring</h3>
+                    <p>Complete monitoring stack with Prometheus, Grafana, Alertmanager, and Node Exporter. Includes preconfigured dashboards and alerting rules for production systems.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/prometheus-grafana-monitoring" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>ArgoCD GitOps Deployment</h3>
+                    <p>GitOps workflow implementation with ArgoCD. Application manifests for multi-environment support with automated sync policies and RBAC configuration.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/argocd-gitops-deployment" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Azure DevOps Pipeline</h3>
+                    <p>Multi-stage Azure DevOps YAML pipeline for building, testing, and deploying applications to Azure Kubernetes Service (AKS) with approval gates.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/azure-devops-pipeline" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>AWS EKS Cluster Terraform</h3>
+                    <p>Complete AWS EKS cluster infrastructure as code with managed node groups, IAM roles, VPC configuration, and auto-scaling using Terraform.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/eks-cluster-terraform" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Python Automation Scripts</h3>
+                    <p>DevOps automation scripts for AWS EC2 management, Docker cleanup, and backup automation. Built with boto3, docker SDK, and production-ready error handling.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/python-automation-scripts" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Nginx Load Balancer</h3>
+                    <p>High-performance Nginx load balancer with SSL termination, rate limiting, health checks, and WebSocket support. Includes Docker deployment configuration.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/nginx-load-balancer-config" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Kubernetes Tetris Game</h3>
+                    <p>Containerized Tetris game deployed on Kubernetes cluster with high availability. Includes deployment manifests and service configuration.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/tetris-game" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job Search Automation -->
+            <h3 class="category-title">Job Search Automation</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Semiconductor Job Application Automation</h3>
+                    <p>Intelligent automation system for semiconductor industry applications across 40+ companies (Intel, NVIDIA, Qualcomm, AMD). Features AI-powered resume customization with dynamic styling, multi-platform support (Workday + custom portals), ATS optimization, and Chrome DevTools integration. Reduces application time by 90%.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/semiconductor-job-automation" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>AI Resume Optimizer</h3>
+                    <p>Intelligent resume customization tool that automatically tailors resumes to job descriptions using AI and web scraping. Features ATS optimization, role-based template selection (DevOps, Verification, DFT, PD), and automated formatting with Chrome DevTools integration.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/ai-resume-optimizer" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>LinkedIn Auto-Apply Automation</h3>
+                    <p>Advanced job application automation system using Chrome DevTools MCP and VS Code integration. Features scheduled daily runs, smart form filling, W-2 filtering, automatic experience field population, and comprehensive logging. Built with Bash, AppleScript, and browser automation.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/linkedin-auto-apply" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workplace Automation -->
+            <h3 class="category-title">Workplace Automation</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Excel Data Cleaner & Formatter</h3>
+                    <p>Python automation tool for cleaning and processing Excel files while preserving formatting. Features smart data filtering, location updates based on business rules, format preservation with openpyxl, and batch processing capabilities for AC inventory management.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/excel-cleaner" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Browser Automation Monitor</h3>
+                    <p>System monitoring tool that keeps Comet browser active using AppleScript automation. Features keepalive signals, desktop notifications for downtime, activity simulation, and comprehensive logging for continuous browser automation tasks.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/comet-monitor" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hardware Design & Verification -->
+            <h3 class="category-title">Hardware Design & Verification</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>ATPG and Fault Simulation for SoC</h3>
+                    <p>Design-for-Test (DFT) implementation with ATPG algorithms including D-algorithm and PODEM. Achieved 95% stuck-at fault coverage for complex SoC designs. Features RTL fault simulation, test pattern generation, and RTPG optimization reducing test time by 25%.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/dft-atpg-soc" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Web Applications -->
+            <h3 class="category-title">Web Applications</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Tablet Doc Studio</h3>
+                    <p>Modern web application built with Lovable for document management and collaboration. Features authentication, responsive design, and real-time document editing capabilities.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/blackskyi/tablet-doc-studio" class="btn-small" target="_blank">GitHub</a>
+                        <a href="https://tablet-doc-studio.lovable.app/auth" class="btn-small" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Creative Projects & Filmmaking -->
+            <h3 class="category-title">Creative Projects & Filmmaking</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Award-Winning Short Film 1</h3>
+                    <p>Multiple Best Short Film Awards. A compelling narrative exploring human emotions and relationships through visual storytelling. Demonstrates creative direction, cinematography, and post-production expertise.</p>
+                    <div class="project-links">
+                        <a href="https://www.youtube.com/watch?v=dhl5R1QvKgs" class="btn-small" target="_blank">Watch on YouTube</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Award-Winning Short Film 2</h3>
+                    <p>Best Short Film Award winner. Showcases innovative storytelling techniques with powerful cinematography and emotional depth. Features original screenplay, directing, and editing work.</p>
+                    <div class="project-links">
+                        <a href="https://www.youtube.com/watch?v=kGXftdPxnk8" class="btn-small" target="_blank">Watch on YouTube</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Award-Winning Short Film 3</h3>
+                    <p>Recognized with Best Short Film Award. Explores complex themes through character-driven narrative and visual composition. Demonstrates mastery of film language and audience engagement.</p>
+                    <div class="project-links">
+                        <a href="https://www.youtube.com/watch?v=1qm0VGsL1yM" class="btn-small" target="_blank">Watch on YouTube</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Award-Winning Short Film 4</h3>
+                    <p>Best Short Film Award recipient. Features innovative cinematography, compelling narrative arc, and professional post-production. Showcases ability to craft emotionally resonant stories with technical excellence.</p>
+                    <div class="project-links">
+                        <a href="https://www.youtube.com/watch?v=1yemYWPXwpw" class="btn-small" target="_blank">Watch on YouTube</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-text">I'm always open to new opportunities and collaborations!</p>
+            <div class="contact-links">
+                <a href="mailto:gocoolpkumar@gmail.com" class="btn">Email Me</a>
+                <a href="https://github.com/blackskyi" class="btn" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/gokul-pk-4b16b9345/" class="btn" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Gokul PK. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        // Password protection for files
+        const correctPassword = 'Forgotpassword!23';
+
+        function showPasswordPrompt(event) {
+            event.preventDefault();
+            document.getElementById('passwordModal').style.display = 'flex';
+            document.getElementById('passwordInput').value = '';
+            document.getElementById('errorMessage').textContent = '';
+        }
+
+        function closeModal() {
+            document.getElementById('passwordModal').style.display = 'none';
+        }
+
+        function checkPassword() {
+            const enteredPassword = document.getElementById('passwordInput').value;
+            const errorMessage = document.getElementById('errorMessage');
+
+            if (enteredPassword === correctPassword) {
+                closeModal();
+                document.getElementById('files').classList.remove('hidden');
+                document.getElementById('files').scrollIntoView({ behavior: 'smooth' });
+                // Store access in session
+                sessionStorage.setItem('filesAccess', 'granted');
+            } else {
+                errorMessage.textContent = 'Incorrect password. Please try again.';
+                errorMessage.style.display = 'block';
+            }
+        }
+
+        // Allow Enter key to submit password
+        document.getElementById('passwordInput').addEventListener('keypress', function(event) {
+            if (event.key === 'Enter') {
+                checkPassword();
+            }
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(event) {
+            const modal = document.getElementById('passwordModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Check if user already has access in this session
+        window.addEventListener('load', function() {
+            if (sessionStorage.getItem('filesAccess') === 'granted') {
+                document.getElementById('files').classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
